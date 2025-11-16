@@ -1,0 +1,738 @@
+.pr-0 {
+	padding-right: 0!important;
+}
+.pl-0 {
+	padding-left: 0!important;
+}
+.fzflShortcodeAdm i.fa-question {
+	margin-left: 12px;
+}
+#fzflFilterTitleWrapLabel{
+	font-weight: bold;
+    font-size: 16px;
+}
+#fzflFilterTitleShell{
+	display: inline-block;
+    font-size: 13px;
+    cursor: pointer;
+}
+#fzflFilterTitleShell i {
+    color: #2271b1;
+}
+
+/* Shortcodes */
+.fzflShortcodeAdm {
+    display: flex;
+    text-align: right;
+}
+.fzflShortcode input{
+	text-align: center;
+}
+.fzflCopyTextCodeSelectionShell{
+    padding: 0 15px 20px !important;
+	display: block !important;
+}
+.fzflCopyTextCodeSelectionShell > div{
+	display: block !important;
+}
+
+.fzflCopyTextCodeSelectionShell .fzflTooltipInfo{
+    padding-top: 4px;
+}
+/* Tabs */
+.fzflSub{
+	margin: 0px;
+}
+.fzflSub li{
+	display: inline-block;
+	margin: 0;
+	padding: 0;
+	white-space: nowrap;
+	margin-bottom: -0.1em;
+}
+.fzflMainBtnsShell .fzflSub li{
+	margin-left: 10px;
+}
+#fzflFiltersEditForm .fzflSub.tabs-wrapper li a.button {
+    min-height: 30px;
+    margin: 0 -0.3em 0 .5em;
+	border: 1px solid #c3c4c7;
+	padding: 5px 10px;
+	font-size: 14px;
+	line-height: 1.71428571;
+	font-weight: 600;
+	background: #dcdcde;
+	color: #50575e;
+	text-decoration: none;
+	white-space: nowrap;
+	border-radius: 0;
+}
+#fzflFiltersEditForm .fzflSub.tabs-wrapper li a.button.current {
+    border-bottom-color: transparent !important;
+    background: #f0f0f1;
+    color: #000;
+}
+.fzflSub.control-buttons .button i + span{
+	padding-left: 5px;
+}
+#fzflFiltersEditForm .fzflSub.tabs-wrapper li a.button:hover, #fzflFiltersEditForm .fzflSub.tabs-wrapper li a.button:active, #fzflFiltersEditForm .fzflSub.tabs-wrapper li a.button:focus {
+	outline: none !important;
+	-webkit-box-shadow: none;
+	-moz-box-shadow: none;
+	box-shadow: none;
+	background-color: #fff;
+	color: #3c434a;
+	text-decoration: underline;
+}
+#fzflFiltersEditForm .tabs-wrapper {
+	padding: 0;
+    float: left;
+    border-bottom: 1px solid #c3c4c7;
+    width: 100%;
+}
+#fzflFiltersEditForm .row {
+	flex-wrap: nowrap;
+	display: block;
+}
+#row-tab-settings .tabs-wrapper{
+	padding-top: 20px;
+}
+.fzflMainTabsContainer {
+	padding: 0 15px;
+}
+
+.fzflFiltersTabContents {
+	padding: 15px 15px 15px 0 !important;
+}
+.fzflFiltersBlockPreview {
+	background-color: #ffffff;
+	border: 1px solid #d8dfe3;
+	border-top: none;
+	padding: 15px;
+	margin: 0 -15px;
+	overflow: visible;
+	visibility: hidden;
+	display: flex;
+}
+.fzflFiltersBlockPreview .fzflPriceRangeField#fzflMinPrice,
+.fzflFiltersBlockPreview .fzflPriceRangeField#fzflMaxPrice {
+	max-width: 50px;
+}
+.fuzwp-content .no-lr-padding {
+	padding-left: 0!important;
+	padding-right: 0!important;
+}
+.fuzwp-content .no-l-padding {
+	padding-left: 0!important;
+}
+.fuzwp-content .no-r-padding {
+	padding-right: 0!important;
+}
+.fzflPreviewTitle {
+	padding: 14px 32px 0 20px;
+	border-bottom: 1px solid #d8dfe3;
+	font-size: 16px;
+	min-height: 30px;
+	line-height: 30px;
+	margin: 0;
+	text-align: center;
+	font-weight: bold;
+}
+.sub-tab {
+    position: relative;
+    text-align: left;
+    z-index: 0;
+}
+.sub-tab.fuzwp-input-group {
+	margin: 0 -0.3em 0 .5em;
+}
+.sub-tab .button:not(.disabled) {
+	border-bottom: transparent !important;
+	background-color: #f8fafb;
+	box-shadow: none;
+}
+.sub-tab.fuzwp-input-group .button {
+    /*margin-right: 1px !important;*/
+    line-height: 22px !important;
+    height: 22px !important;
+    min-height: 22px !important;
+    font-size: 13px !important;
+    padding: 0 8px;
+	white-space: nowrap;
+	border-radius: 0;
+	margin: 0;
+    border: 1px solid #c3c4c7;
+    font-weight: 600;
+    background: transparent;
+    color: #50575e;
+}
+
+.sub-tab.fuzwp-input-group .button.disabled {
+	border: 1px solid #c3c4c7;
+	background: #dcdcde;
+}
+@media (min-width: 992px) {
+	.fuzwp-content .no-md-lr-padding {
+		padding-left: 0!important;
+		padding-right: 0!important;
+	}
+	.fuzwp-content .no-md-l-padding {
+		padding-left: 0!important;
+	}
+	.fuzwp-content .no-md-r-padding {
+		padding-right: 0!important;
+	}
+}
+@media (max-width: 992px) {
+	.fzflFiltersTabContents {
+    	padding: 15px 0;
+	}
+	.fzflFiltersBlockPreview {
+		border-top: 1px solid #d8dfe3;
+	}
+}
+
+/* Settings */
+.row-settings-block{
+	margin-bottom: 15px;
+}
+.settings-block-title {
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 25px;
+    margin: 20px 0 15px 0;
+}
+.fzflFiltersTabContents .settings-value {
+    margin-bottom: 10px;
+    align-items: center;
+    display: flex;
+}
+.settings-block-values .settings-value {
+	float: left;
+	margin-right: 15px;
+}
+.sub-block-values {
+	line-height: 25px;
+}
+.sub-block-values .inner-float {
+	display: block;
+}
+.sub-block-values .settings-float {
+	float: left;
+	display: flex;
+	padding-right: 15px;
+	align-items: flex-end;
+}
+.settings-value-label{
+	margin-right: 5px;
+	min-height: 20px;
+}
+.settings-label-right{
+	margin-right: 5px;
+	padding-right: 15px;
+	text-align: right;
+}
+.settings-label-left{
+	margin-left: 5px;
+	padding-left: 15px;
+	text-align: left;
+}
+.settings-label-after{
+	margin-left: 5px;
+}
+.settings-block-values textarea {
+	width: 100%;
+	height: 100px;
+}
+#fzflFiltersEditForm input {
+	outline: none;
+}
+.fzflFiltersTabContents input {
+	margin-right: 2px;
+}
+.row-settings-block input, .row-settings-block select {
+	max-width: 100%;
+}
+.settings-value {
+	max-width: 100%;
+}
+.fuzwp-number {
+    text-align: right;
+}
+
+#fzflFiltersEditForm .row-tab, #fzflFiltersEditForm .sub-tab-content {
+	display: none;
+}
+#fzflFiltersEditForm .sub-tab-content {
+	padding-left: 25px;
+}
+#fzflFiltersEditForm .row-tab.active, #fzflFiltersEditForm .sub-tab-content.active {
+	display: block;
+}
+#fzflFiltersEditForm .fzflMainBtnsShell{
+	text-align: right;
+}
+.fzflSearchTypeWrapp{
+	margin-top: 20px;
+	padding-bottom: 15px;
+}
+.fzflSearchTypeWrapp > div{
+	display: inline-block;
+}
+.fzflCheckColumns > div {
+	display: inline-block;
+}
+#fzflSearchType label{
+	padding-left: 10px;
+}
+#fzflSearchType label{
+	padding-left: 10px;
+	font-weight: 500;
+	font-size: 14px;
+}
+#fzflSearchTable_wrapper .dt-buttons, #fzflSortTableContent .dt-buttons{
+	display: inline-block;
+}
+#fzflSearchContentTbl{
+	margin-bottom: 25px;
+}
+.fzflTitle {
+	font-weight: bold;
+	font-size: 16px;
+}
+
+#fzflTableTitleShell{
+	display: inline-block;
+	width: 100%;
+	text-align: left;
+	vertical-align: top;
+	cursor: pointer;
+	color: #666;
+}
+#fzflTableTitleLabel{
+	margin: 0;
+	font-size: 23px;
+	font-weight: 400;
+	line-height: 29px;
+}
+
+#fzflFiltersEditForm table.dataTable thead .sorting_desc,
+#fzflFiltersEditForm table.dataTable thead .sorting_asc,
+#fzflFiltersEditForm table.dataTable thead .sorting {
+	background-position: left;
+}
+#fzflFiltersEditForm th.no-sort{
+	padding-left: 10px!important;
+}
+.fzflProperties label{
+	display: inline-block;
+	margin-bottom: 5px;
+	font-weight: 700;
+	padding-left: 20px;
+}
+.fzflProperties label:first-child{
+	display: inline-block;
+	margin-bottom: 5px;
+	font-weight: 700;
+	padding-left: 5px;
+}
+.fzflProperties label input{
+	margin: 0px;
+}
+
+table thead th i{
+	position: absolute;
+	top: 6px;
+}
+table thead th{
+	position: relative;
+}
+.fzflHidden{
+	display: none!important;
+}
+.fzflVisibilityHidden{
+	visibility: hidden;
+}
+.fzflPro{
+	display: block;
+	font-size: 10px;
+}
+#chooseIconPopup .items-list {
+	display: block;
+	width: 100%;
+	position: relative;
+}
+#chooseIconPopup .items-list .item {
+	cursor: pointer;
+	width: 20%;
+	position: relative;
+	height: 150px;
+	text-align: center;
+	float: left;
+	-webkit-transition: all 250ms linear;
+	-moz-transition: all 250ms linear;
+	-o-transition: all 250ms linear;
+	transition: all 250ms linear;
+}
+#chooseIconPopup .items-list .item .item-inner {
+	position: relative;
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: -moz-box;
+	display: -ms-flexbox;
+	display: flex;
+	width: 100%;
+	height: 100%;
+	-ms-flex-pack: center;
+	-ms-flex-align: center;
+	-webkit-box-pack: center;
+	-webkit-justify-content: center;
+	-moz-box-pack: center;
+	justify-content: center;
+	-webkit-box-align: center;
+	-webkit-align-items: center;
+	-moz-box-align: center;
+	align-items: center;
+}
+#chooseIconPopup .items-list .item .item-title {
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	font-size: 12px;
+	line-height: 1em;
+	text-align: center;
+}
+.fzflIconPreview{
+	float: right;
+	margin: 20px;
+}
+.fzflIconPreview .fuzwp-filter-loader {
+	color: #000000;
+}
+#fzflSearchType label input{
+	margin: -4px 4px 0 0 !important;
+}
+.wp-admin select[name="settings[width][width_unit]"] {
+	line-height: 33px;
+	height: 33px;
+	vertical-align: unset;
+}
+label{
+	margin-bottom: 6px;
+}
+input[type=checkbox]{
+	margin: 0px;
+}
+.fzflCheckColumns label{
+	padding-left: 10px;
+}
+.fzflCheckColumns{
+	padding-bottom: 20px;
+}
+#fzfl-table-wrapper-1 #fzflPreviewTable{
+	margin: inherit;
+}
+#fzflSetProperties{
+	margin-left: 15px;
+	margin-top: 1px;
+}
+.fzflControlButtons{
+	margin-top: 0px;
+	padding: 20px 0px;
+}
+.fzflControlButtons #fzflAddProducts.active{
+	background-color: #eee;
+}
+.fzflPropertiesWrapp .fzflOptions{
+	display: inline-block;
+	padding: 0px 25px;
+	font-size: 14px;
+	font-weight: bold;
+}
+.fzflOptionHandlers div{
+	display: inline-block;
+	padding: 5px 3px;
+}
+.fzflPropertiesChangeNameWrapp label{
+	display: block;
+	padding-bottom: 5px;
+}
+.fzflSortTableContent{
+	padding-top: 20px;
+}
+.fzflPropertiesWrapp{
+	padding: 15px;
+	border: 2px solid #9da2a8;
+}
+.dataTables_scroll{
+	padding-top: 5px;
+}
+#fzflSearchTable_wrapper, #row-tab-set-properties{
+	padding: 20px;
+}
+#fzflSearchTable_wrapper .dataTables_filter{
+	line-height: 2.5;
+}
+#row-tab-add-products h3, #row-tab-set-properties h3{
+	margin-top: 55px;
+}
+#fzflSearchTable_wrapper tfoot tr th{
+	display: none;
+}
+#fzflSearchTable{
+	border-bottom: 1px solid #111;
+}
+.fzflFiltersBlock{
+/*	padding: 15px;
+    border: #506971 solid 1px;*/
+    margin: 0;
+}
+.fzflFiltersBlock .fzflFilter{
+	border: 1px solid #dcdcde;
+    width: 100%;
+    background: #dcdcde;
+}
+.fzflFiltersBlock .fzflFilter:not(:last-child){
+	margin-bottom: 10px;
+}
+.fzflFiltersBlock .fzflOptions{
+    width: 100%;
+    background: #ffffff;
+    padding: 15px 0;
+}
+.fzflFiltersBlock .fzflFilter .fzflFilterTitle{
+	display: inline-block;
+	font-size: 14px;
+	font-weight: bold;
+	line-height: 25px;
+	padding: 5px 0;
+	white-space: nowrap;
+	max-width: 200px;
+	text-transform: uppercase;
+	margin: 0;
+}
+.fzflDelete, .fzflToggle{
+	float: right;
+	margin: 4px 6px !important;
+	line-height: 21px;
+	font-size: 16px;
+}
+.fzflMoveVert {
+	margin: 4px 6px !important;
+	line-height: 21px;
+	font-size: 16px;
+	cursor: move;
+}
+.fzflTooltips{
+	text-align: right;
+}
+.fzflRangeByHandSetup{
+	margin-left: 20px!important;
+}
+.fzflRangeByHand > div{
+	display: inline-block;
+}
+.fzflRangeByHandHandler{
+	padding: 0px 8px;
+}
+.fzflRangeByHandAddButton{
+	padding-top: 15px;
+}
+.fzflWarning{
+	border: 1px solid red!important;
+}
+#fzflPriceRangeModel{
+	display: none;
+}
+.fzflFilterFrontTitleOpt, .fzflFilterFrontDescOpt{
+	display: inline-block;
+	float: right;
+	padding: 2px 10px;
+}
+.fzflFilter input {
+	line-height: normal;
+}
+.fzflFiltersBlock .sortable-placeholder {
+	height: 30px;
+	background-color: #f0f8ff;
+}
+.fzflFilter .fzflHeaders{
+	cursor: move;
+}
+.fzflFilter .fzflHeaders input{
+	width: 150px;
+	display: inline-block;
+	background-color: #f4f7f9 !important;
+    height: 26px !important;
+    font-weight: normal;
+}
+input.fzflSmallInput{
+	max-width: 100px;
+}
+.fzflCombineOptions {
+	display: flex;
+}
+.fzflCombineOptions input.fzflSmallInput{
+	height: 28px;
+}
+
+.fzflSkinWrapper{
+	display: inline-block;
+	max-width: 50%;
+	height: 150px;
+	cursor: pointer;
+}
+.fzflFiltersBlock td .chosen-container:nth-child(3){
+	display: none;
+}
+
+@media (max-width: 500px) {
+	.settings-value input, .fzflFiltersBlock .fzflFilter select {
+		max-width: 100px;
+	}
+}
+#fzflFiltersEditTabs .wp-picker-default {
+  margin-top: 0;
+}
+.fzflProAd {
+	width: 100%;
+}
+.fzflProLabel {
+	font-size: 14px;
+	font-weight: 700;
+	color: #0074a2;
+	border-bottom: 1px dashed #0074a2;
+	line-height: 18px;
+}
+.fuzwp-input-group .fzflProLabel {
+	margin: 0 10px;
+	border: 0;
+}
+#fzflChooseFilters option:not([data-available="add"]) {
+	background-color: #f8fafb;
+    color: #f9a9a9;
+}
+.fzflProLabel .light {
+	color: #03a9f4;
+}
+.fuzwp-plugin .ui-pg-table .ui-state-disabled {
+    display:none;
+}
+#fzflTableTblEmptyMsg a {
+    font-style: italic;
+    color: #2271b1;
+}
+
+.fzflFiltersBlock .fzflFilter:after, .fzflFiltersBlock .fzflHeaders:after, .sub-block-values .inner-float:after {
+	content: " ";
+	display: table;
+	clear: both;
+}
+#fzflFiltersEditForm .chosen-container-multi {
+	width:100% !important;
+	max-width: 400px; 
+}
+.fzflRightLabel {
+	line-height: 25px;
+    margin-left: 5px;
+}
+.fzflSubOption {
+	padding-left: 30px;
+}
+.row-settings-block:after {
+    clear: both;
+    content: " ";
+    display: table;
+}
+#fzflTableTblNav, #gview_fzflTableTbl .ui-state-default {
+	background: transparent;
+	border: 0;
+}
+#fzflTableTblNav table {
+	max-height: 100px;
+}
+#fzflTableTblEmptyMsg {
+	text-align: center;
+}
+#fzflTableTbl tr {
+	height: 32px;
+}
+#gview_fzflTableTbl td, #gview_fzflTableTbl th {
+	padding: 0 7px;
+	min-width: 40px;
+}
+#fzflTableTbl_cb {
+	width: 40px !important;
+}
+@media (max-width: 585px) {
+	select.fuzwp-flat-input[name="shortcode_example"] {
+		max-width: 80%;
+	}
+}
+
+.icon-move:before
+{
+    content: "\f047";
+}
+
+.fzflMoveWrap
+{
+    display: none;
+    flex-direction: column;
+    height: 25px;
+    width: 35px;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: -10px;
+}
+
+.settings-value:hover .fzflMoveWrap, .fzflMoveWrap.fzflMoveWrapMobile
+{
+    display: flex;
+}
+
+.fzflMove
+{
+    width: 13px;
+    height: 13px;
+    display: flex;
+    text-decoration: none;
+}
+
+.fzflMove:hover
+{
+    text-decoration: none;
+}
+
+.fzflImportReasonShell {
+	display: block;
+	margin-bottom: 10px;
+}
+#fzflImportWnd {display: none; clear:both;}
+#fzflImportWnd input[type="text"],
+#fzflImportWnd textarea {
+	width: 100%;
+}
+#fzflImportWnd h4 {
+	line-height: 1.53em;
+}
+
+.fzfl-admin-btn-get-pro{
+	position: relative;
+}
+.fzfl-admin-btn-get-pro::before{
+    content: 'PRO';
+    position: absolute;
+    display: block;
+    right: 0px;
+    top: -9px;
+    color: #03a9f4;
+    font-size: 10px;
+}
+.fzfl-action-off {
+	color: red !important;
+}
+.fzfl-action-on {
+	color: green !important;
+}

@@ -1,0 +1,458 @@
+.fzflSingleInputSearch {
+	position: relative;
+}
+.fzflSingleInputSearch input.passiveFilter {
+	width: 100%;
+    margin: 5px 0px;
+    box-sizing: border-box;
+	padding-right: 30px;
+}
+.fzflSingleInputSearch button, .fzflSearchWrapper button {
+	position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 30px;
+    background: none;
+    border: none;
+    font-size: 13px;
+    outline: none;
+    margin: auto 0;
+    bottom: 0;
+    line-height: normal;
+    padding: 5px 10px;
+}
+.fzflSingleInputSearch button:before {
+    content: '\f002';
+    font-family: "FontAwesome";
+    display: block;
+    color: #777;
+}
+.fzflSearchWrapper button:before {
+    content: '\f054';
+    font-family: "FontAwesome";
+    display: block;
+    color: #777;
+}
+.fzflLabelInputSearch {
+	display: flex;
+}
+.fzflBeforeInputSearch, .fzflAfterInputSearch {
+	align-self: center;
+	white-space: nowrap;
+}
+.fzflBeforeInputSearch {
+	margin-right: 10px;
+}
+.fzflAfterInputSearch {
+	margin-left: 3px;
+}
+.fzflValue img{
+    vertical-align: text-bottom;
+    display: inline-block;
+    margin: 0px 5px 0px 0;
+}
+.fzflCustomLoader {
+    background-repeat: no-repeat;
+    min-width: 30px;
+    min-height: 30px;
+    max-width: 500px;
+    max-height: 500px;
+}
+.fzflShowMoreWrapper, .fzflShowFewerWrapper {
+    cursor: pointer;
+    font-size: smaller;
+    font-weight: 700;
+    margin-bottom: 0; 
+}
+@media (max-width: 992px) {
+	.fzflShowMoreWrapper, .fzflShowFewerWrapper {
+		font-size: larger;
+	}
+}
+.fzflMoreHidden {
+    display: none !important;
+}
+.fzflSelectedParameters {
+    display: block;
+    padding: 10px 0px;
+    clear: both;
+}
+.fzflSelectedParametersClear {
+    display: inline-block;
+    cursor: pointer;
+    margin: 2px 5px;
+    text-decoration: underline;
+}
+.fzflSelectedParameter {
+    display: inline-block;
+    padding: 2px 5px;
+    margin: 5px !important;
+    background-color: #eae1e1;
+    border-radius: 2px;
+}
+.fzflSelectedParameter[data-query-logic="not_in"] .fzflSelectedTitle {
+    text-decoration: line-through;
+}
+.fzflSelectedTitle{
+    display: inline-block;
+    padding-left: 5px !important;
+}
+.fzflSelectedTitle img {
+    display: inline-block;
+    vertical-align: middle;
+        margin-right: 5px;
+}
+.fzflSelectedDelete{
+    display: inline-block;
+    cursor: pointer;
+}
+.wfpHideButton {
+    width: 100%;
+    max-width: 300px;
+    align-items: center;
+}
+.wfpHideButton i, .wfpHideButton svg {
+    float: right;
+    line-height: inherit;
+}
+.fzflHideFilter {
+    display: none !important;
+}
+.wfpHideButton:after, .fzflSelectedParameters:after {
+    content: " ";
+    display: table;
+    clear: both;
+}
+.fzflFilterWrapper .fzflTermWrapper input{
+    display: none !important;
+}
+.fzflButtonsFilter .fzflTermWrapper {
+    text-align: center;
+    display: inline-block;
+    cursor: pointer;
+    width: auto;
+    -webkit-touch-callout: none; /* iOS Safari */
+    -webkit-user-select: none; /* Safari */
+    -khtml-user-select: none; /* Konqueror HTML */
+    -moz-user-select: none; /* Old versions of Firefox */
+    -ms-user-select: none; /* Internet Explorer/Edge */
+    user-select: none;
+    white-space: nowrap;
+}
+.fzflButtonsFilter .fzflTermWrapper .fzflValue {
+    padding: 0 !important;
+}
+.fzflButtonsFilter .fzflCount, .fzflTextFilter .fzflCount {
+    padding: 0 0 0 3px;
+}
+.fzflTextFilter .fzflCheckbox label {
+    display: none !important;
+}
+.fzflTextFilter .fzflCheckbox input {
+    display: none !important;
+}
+.fzflTextFilter .fzflValue {
+    padding-left: 0;
+}
+.fzflTextFilter .fzflValue.fzflTermChecked {
+    font-weight: bolder;
+}
+.fzflSwitchFilter input.fzflSwitch{
+    display: none !important;
+}
+.fzflSwitchFilter label.fzflSwitch {
+    cursor: pointer;
+    text-indent: -9999px;
+    width: 30px;
+    height: 16px;
+    background: #b0bec5;
+    display: block;
+    border-radius: 100px;
+    position: relative;
+    margin: 0;
+}
+.fzflSwitchFilter label.fzflSwitch:after {
+    content: '';
+    position: absolute;
+    top: 1px;
+    left: 1px;
+    width: 14px;
+    height: 14px;
+    background: #fff;
+    border-radius: 90px;
+    transition: 0.3s;
+}
+.fzflSwitchFilter input.fzflSwitch:checked + label.fzflSwitch {
+    background: #81d742;
+}
+.fzflSwitchFilter input.fzflSwitch:checked + label.fzflSwitch:after {
+    left: calc(100% - 1px);
+    transform: translateX(-100%);
+}
+.fzflSwitchFilter label.fzflSwitch:active:after {
+    width: 16px;
+}
+.fzflToggleSwitch {
+    display: inline-block;
+    vertical-align: middle;
+}
+li.fzflAbcLetter {
+    font-weight: bold;
+    font-size: larger;
+    width: 100% !important;
+}
+.fzflAbcLink {
+    display: inline-block;
+    margin: 0 5px;
+    cursor: pointer;
+}
+.fzflAbcLinkFirst{
+    margin-left: 0;
+}
+.fzflAbcToggle {
+    cursor: pointer;
+    width: auto;
+    text-decoration: underline dotted;
+}
+.fzflAbcToggle:hover, .fzflAbcLink:hover {
+    color: inherit;
+}
+.fzflButtonsFilter .fzflOptionDisabled {
+    color: #acacac !important;
+    cursor: default;
+}
+
+/* Star Rating */
+.fzflStarsRating {
+    display: inline-block;
+}
+.fzflStarsAdditional, .fzflStarsAdditional5{
+    margin: auto 0 auto 5px;
+    white-space: nowrap;
+    float: right;
+    font-size: 14px;
+    color: #444;
+}
+.rtl .fzflStarsAdditional, .rtl .fzflStarsAdditional5{
+     margin: auto 5px auto 0;
+}
+.fzflStarsRatingBlock{
+    display: flex;
+    font-size: 20px;
+    line-height: 20px;
+    position: relative;
+    margin-bottom: 5px;
+}
+.fzflStarsRatingLine{
+    display: inline-flex;
+    line-height: 20px;
+    height: 20px;
+    font-size: 20px;
+}
+.fzflStarInput{
+    position: absolute;
+    left: -9999px;
+}
+.fzflLineChecked .fzflStarsAdditional{
+    font-weight: bold;
+}
+.fzflStarItem{
+    -webkit-tap-highlight-color: transparent;
+    cursor: pointer;  
+    position: relative;
+    padding-right: 3px;
+    margin-left: 0 !important;
+}
+.fzflRatingStar{
+    display: flex;
+    width: 1em;
+    height: 1em;
+    fill: currentColor;
+    stroke: #a3a3a3;
+    stroke-width: 2px;
+}
+.fzflStarsRatingLine .checked {
+    color: #eeee22;
+}
+
+/* Colors Rating */
+.fzflColorsFilter label.icon {
+    border-width: 0;
+    border-style: solid;
+    height: 16px;
+    width: 16px;
+    float: left;
+    background-color: #000000;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+.fzflColorsFilter {
+    display: inline-block;
+    width: 100%;
+}
+.fzflColorsFilter input[type=checkbox] { display: none !important; }
+.fzflColorsFilterHor label.icon {
+    margin: 0;
+    font-weight: normal;
+}
+.fzflColorsRow {
+    clear:both;
+}
+.fzflColorsFilterVer {
+    display: flex;
+}
+.fzflColorsFilterVer label.icon {
+    display: inline-block;
+    margin: 0 0 6px 0;
+    font-weight: normal;
+	flex: 1 0 auto;
+}
+.fzflColorsFilterVer .fzflColorsCol {
+    display: inline-block;
+    margin-right: 10px;
+    float: left;
+}
+.fzflColorsFilterVer .fzflColorsCol .fzflColorsColBlock {
+    display: flex;
+}
+.fzflColorsFilterVer label.fzflAttrLabel {
+    font-weight: normal;
+    margin-left: 10px;
+}
+.fzflColorsFilter input:checked + label.icon:before {
+  content: '\f00c';
+    font-family: FontAwesome !important;
+    margin-left: 25%; 
+}
+.fzflPriceRangeCustom {
+    display: block;
+    margin-left: 20px;
+}
+.fzflPriceRangeCustom input {
+    max-width: 35%;
+    min-width: 30px;
+    min-height: 20px;
+    margin: 0 5px;
+}
+.fzflPriceRangeCustom i {
+    float: none;
+}
+.fzflSearchWrapper {
+    position: relative;
+}
+.fzflSearchWrapper input {
+    padding-left: 5px !important;
+    padding-right: 40px !important;
+}
+.rtl .fzflSearchWrapper input {
+    padding-left: 40px !important;
+    padding-right: 5px !important;
+}
+.animate-rotate {
+    animation: 1s linear 0s normal none infinite running animate-rotate;
+    -webkit-animation: 1s linear 0s normal none infinite running animate-rotate;
+}
+#fzflMinAttrNum,
+#fzflMaxAttrNum {
+    width: 35%;
+    min-width: 16%;
+    display: inline-block;
+}
+@keyframes animate-rotate {
+    0% {transform: rotate(0deg);}
+    100% {transform: rotate(360deg);}
+}
+@-webkit-keyframes animate-rotate {
+    0% {transform: rotate(0deg);}
+    100% {transform: rotate(360deg);}
+}
+
+.animate-jump {
+    animation: 0.7s linear 0s normal none infinite running animate-jump;
+    -webkit-animation: 0.7s linear 0s normal none infinite running animate-jump;
+    position:relative;
+}
+@keyframe animate-jump {
+    from {top: -25px;}
+    to {top: 25px;}
+}
+@-webkit-keyframes animate-jump {
+    from {top: -25px;}
+    to {top: 25px;}
+}
+
+.animate-flip {
+    animation: 2s linear 0s normal none infinite running animate-flip;
+    -webkit-animation: 2s linear 0s normal none infinite running animate-flip;
+}
+@keyframes animate-flip {
+    0% {transform: rotateY(0deg);}
+    100% {transform: rotateY(360deg);}
+}
+@-webkit-keyframes animate-flip {
+    0% {transform: rotateY(0deg);}
+    100% {transform: rotateY(360deg);}
+}
+.hideUntilPrevSelected {
+    display:none !important;
+}
+
+.fzflDisable select{
+    background: #aaaaaa;
+}
+
+.fzflDisable .ms-options-wrap > button {
+    background-color: #aaaaaa !important;
+    pointer-events: none !important;
+    opacity: 0.6;
+    cursor: not-allowed !important;
+} 
+
+.fzflDisable .ms-options-wrap > .ms-options {
+    display: none !important;
+}
+
+
+/* Floating Filter */
+.fzflFloatingWrapper {
+    background: #FFFFFF;
+	z-index: 999999;
+    position: fixed !important;
+    display:none;
+    min-width: 200px;
+	max-width: 100%;
+    max-height: 100%;
+}
+.fzflFloatingTitle {
+    padding: 10px 30px 10px 10px;
+    overflow: hidden;
+    white-space: nowrap;
+    font-size: 16px;
+    line-height: 16px;
+	/*margin: 0 -10px 10px -10px;*/
+}
+.fzflFloatingClose {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+	font-weight: normal;
+	cursor: pointer;
+}
+.fzflFloatingOverlay {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9998;
+  cursor: pointer;
+}
+.fzflFloating {
+	overflow: auto;
+    padding: 0 10px 10px 10px;
+}

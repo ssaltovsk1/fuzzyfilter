@@ -1,0 +1,4 @@
+.fzflFilterVerScroll li > div {
+	display: block;
+	vertical-align: baseline;
+}

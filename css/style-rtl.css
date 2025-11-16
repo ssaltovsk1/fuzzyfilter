@@ -1,0 +1,55 @@
+.fuzwp-wrap{
+	margin-right: -20px;
+	margin-left: 0;
+}
+#fzflPopupMainControllsShell {
+	padding-right: 15px !important;
+}
+.fuzwp-plugin .fzflCopyTextCode,
+#fzflPopupEditors textarea, 
+#fzflPopupEditors .CodeMirror {
+	direction: ltr;
+}
+.chosen-container-single.chosen-container-single-nosearch .chosen-search,
+.chosen-container .chosen-drop {
+	left: 9999px;
+}
+.fuzwp-plugin select {
+    background: #fff url(images/down.png) no-repeat left 5px top 55% !important;
+    padding-left: 24px !important;
+}
+#fzflFiltersEditForm .chosen-container-multi {
+	max-width: 100% !important;
+}
+.sub-block-values {
+	direction: ltr;
+}
+.sub-block-values input, .sub-block-values select, .sub-block-values .fuzwp-color-picker {
+	direction: rtl;
+}
+.fuzwp-plugin .wp-color-result {
+	border-left-style: none !important;
+	border-right: #d8dfe3 solid 1px !important;
+}
+.fzflRightLabel {
+    margin-right: 5px;
+    margin-left: 0;
+}
+.settings-value-label {
+	margin-left: 5px;
+}
+.fzflFilterWrapper i, .fzflFilterWrapper svg{
+    float: left !important;
+}
+.fzflSingleInputSearch button, .fzflSearchWrapper button {
+	left: 0 !important;
+	right: auto !important;
+}
+.fzflSingleInputSearch input, .fzflSearchWrapper input {
+	padding-left: 25px !important;
+}
+.fzflMainWrapper .fzflCount {
+	padding-left: 0;
+	padding-right: 10px;
+}
+

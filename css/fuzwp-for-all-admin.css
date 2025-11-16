@@ -1,0 +1,29 @@
+.fuzwp-error {
+	color: #ff0000;
+}
+.fzflHidden {
+	display: none;
+}
+#toplevel_page_fzfl-filters a[href*="?page=fzfl-filters&tab=gopro"] {
+    color: green;
+}
+#fzflAddDialog{
+	width: 100%!important;
+	margin-top: 10px;
+	min-height: 32px!important;
+}
+.fzflPopupLabel{
+	font-weight: bold;
+}
+.fzflPopupBlock{
+	margin-bottom: 15px;
+}
+.fzflPopupList{
+    max-height: 200px;
+    overflow: auto;
+	margin-top: 5px;
+}
+.fzflPopupList label{
+	margin-left: 10px;
+	margin-right: 10px;
+}

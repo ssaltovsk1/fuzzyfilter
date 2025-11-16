@@ -1,0 +1,108 @@
+@media screen and (max-width: 768px) {
+	#fzflSettingsForm .form-table th,
+	#fzflSettingsForm .form-table td{
+		width: 100%;
+	}
+	#fzflSettingsForm #fzflFormOptDetails_loader_icon {
+		padding-top: 30px;
+	}
+}
+.fuzwp-container.fuzwp-gopro {
+	background-color: #f8fafb;
+}
+.fzfl-gopro {
+	background-image: url("img/30.png");
+	background-repeat: no-repeat;
+	background-position: top right 20px;
+	background-color: #f8fafb;
+	max-width: 1000px;
+	color: #03a9f4;
+	padding: 20px;
+	margin: 0 auto;
+}
+.fzfl-gopro-bundle.fzfl-gopro {
+	background-image: none;
+}
+.fzfl-gopro-header-title {
+	color: #64808e;
+	text-align: center;
+	font-size: 34px;
+	font-weight: bold;
+}
+.fzfl-gopro-header-subtitle {
+	color: #64808e;
+	text-align: center;
+	font-size: 24px;
+	margin-top: 20px;
+}
+.fzfl-gopro-switch {
+	display: flex;
+	justify-content: center;
+	font-size: 22px;
+	margin: 50px auto 20px auto;
+}
+.fzfl-gopro-switch .fzfl-gopro-text {
+	color: #bac5ca;
+	margin: 0 15px;
+	font-size: 30px;
+	font-weight: bold;
+}
+.fzfl-gopro-switch .fzfl-gopro-text.active {
+	color: #03a9f4;
+}
+.fzfl-gopro-block {
+	font-size: 12px;
+	border-radius: 10px;
+	margin-bottom: 20px;
+	max-width: 1200px;
+	padding: 20px;
+	min-width: 240px;
+}
+.fzfl-gopro-bundle .fzfl-gopro-block {
+	background-color: #03a9f4;
+	color: #fff;
+}
+.fzfl-gopro-block-row {
+	max-width: 1030px;
+}
+.fzfl-gopro-title, .fzfl-gopro-desc, .fzfl-gopro-price {
+	font-size: 24px;
+	text-align: center;
+	padding: 30px 0;
+	font-weight: 600;
+}
+.fzfl-gopro-desc {
+	font-size: 20px;
+}
+.fzfl-gopro-price {
+	font-size: 34px;
+}
+.fzfl-gopro-desc i {
+	vertical-align: super;
+	color: #03a9f4 !important;
+}
+.fuzwp-plugin a.fzfl-gopro-button.button {
+	background-color: #03a9f4 !important;
+	border: 2px #03a9f4 solid !important;
+	min-width: 200px;
+	border-radius: 15px !important;
+	font-size: 18px;
+	height: 40px;
+	line-height: 40px;
+	text-align: center;
+}
+.fuzwp-plugin a.fzfl-gopro-button.button:hover, .fuzwp-plugin a.fzfl-gopro-button.button:focus {
+	background-color: #fff !important;
+	color: #03a9f4 !important;
+}
+.fzfl-gopro-bundle a.fzfl-gopro-button.button {
+	background-color: #7e57c2 !important;
+	border: 2px #7e57c2 solid !important;
+}
+.fzfl-gopro-bundle a.fzfl-gopro-button.button:hover, .fzfl-gopro-bundle a.fzfl-gopro-button.button:focus {
+	background-color: #fff !important;
+	color: #7e57c2 !important;
+}
+.fzfl-gopro-hidden {
+	display: none;
+}

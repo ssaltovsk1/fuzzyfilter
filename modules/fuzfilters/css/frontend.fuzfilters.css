@@ -1,0 +1,443 @@
+.fzflFilterWrapper label {
+	margin: 0;
+}
+.fzflHidden{
+	display: none!important;
+}
+.fzflClear{
+	clear: both;
+}
+.fzflVisibilityHidden{
+	visibility: hidden;
+}
+.fzflFilterWrapper {
+	box-sizing: border-box;
+}
+.fzflFilterTitle {
+	margin-bottom: 5px;
+}
+/*Price filter css*/
+.fzflFilterWrapper .ui-slider-horizontal {
+	height: .6em;
+	margin-top: 5px;
+	width:100%;
+}
+.fzflFilterWrapper .ui-slider-range {
+	padding: 0 !important;
+}
+.fzflFilterWrapper .fzflPriceInputs {
+	margin-top: 10px;
+	text-align:center;
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-align: center;
+	align-items: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+}
+.fzflFilterDelimeter {
+	margin-left: 10px;
+	margin-right: 10px;
+}
+.fzflFilterWrapper .fzflCurrencySymbol + div + input,
+.fzflFilterWrapper input + .fzflCurrencySymbol{
+	margin-left: 10px;
+}
+.fzflPriceInputs .fzflCurrencySymbol {
+	margin-right: 3px;
+}
+.fzflFilterWrapper .ui-widget-header {
+	background: #3FE331;
+}
+.fzflPriceRangeField#fzflMinPrice,
+.fzflPriceRangeField#fzflMaxPrice {
+	width: 35%;
+	min-width: 16%;
+	display: inline-block;
+}
+.fzflSearchResultsBlock{
+	position: relative;
+	display: block;
+	clear: both;
+}
+.fzflFilterWrapper{
+	padding: 5px;
+	min-width: 150px;
+	margin: 0 auto;
+	margin-top: 12px;
+	margin-bottom: 12px;
+	width: 100%;
+}
+.fzflFilterWrapper[data-filter-type] {
+	padding: 5px;
+}
+.fzflFilterWrapper[data-display-type="switch"],
+.fzflFilterWrapper[data-display-type="switch"] + .fzflFilterWrapper{
+	margin-top: 0;
+}
+.fzflPriceFilterRange{
+	margin: 0 auto;
+	margin-bottom: 15px;
+	width: 100%;
+}
+.fzflFilterWrapper .wfpTitle{
+	display: inline-block;
+}
+.fzflFilterWrapper .wfpDescription{
+	padding-bottom: 5px;
+}
+.fzflCheckbox {
+	vertical-align: middle;
+	display: inline-block;
+}
+.fzflCheckbox input{
+	cursor: pointer;
+	display: block;
+}
+.fzflCheckboxHier ul{
+	text-align: left;
+	list-style: none;
+}
+.fzflCheckboxHier > ul{
+	margin-left: 0px;
+	margin-bottom: 0px;
+}
+.fzflValue {
+	padding-left: 5px !important;
+}
+.fzflFilterWrapper[data-filter-type="fzflPriceRange"] .fzflValue {
+	padding-left: 10px !important;
+}
+.fzflFilterTaxImgWrapper {
+	display: inline-block;
+	vertical-align: text-bottom;
+}
+.fzflFilterTaxNameWrapper {
+	display: inline;
+}
+.rtl .fzflValue{
+	padding-left: 0 !important;
+	padding-right: 5px !important;
+}
+.fzflFilterButtons{
+	clear: both;
+}
+.fzflFilterButtons .fzflButton{
+	margin-top: 5px;
+	margin-bottom: 5px;
+	margin-left: 5px;
+}
+.fzflFilterButton.fzflButton, .fzflClearButton.fzflButton{
+	width: 47%;
+}
+.fzflPreview{
+	margin: 0 auto;
+	width: 70px;
+}
+.fzflFilterVerScroll li {
+	display:block;
+	width:100%;
+}
+.fzflFilterVerScroll{
+	overflow-y: auto;
+}
+.fzflFilterVerScroll li label {
+	display: block;
+	vertical-align: baseline;
+}
+.fzflFilterWrapper select{
+	width: 100%;
+	width: -moz-available;          /* WebKit-based browsers will ignore this. */
+	width: -webkit-fill-available;  /* Mozilla-based browsers will ignore this. */
+	width: fill-available;
+}
+.woocommerce-ordering{
+	display: none;
+}
+.fzflSearchWrapper{
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+}
+.fzflSearchWrapper .fzflSearchFieldsFilter{
+	width: 100%;
+	margin: 5px 0px;
+}
+.fzflSlugWrapper{
+	display: block;
+	padding: 10px 0px;
+	clear: both;
+}
+.fzflSlugTitle{
+	display: inline-block;
+}
+.fzflSlugDelete{
+	display: inline-block;
+	cursor: pointer;
+}
+.fzflSlug{
+	display: inline-block;
+	padding: 5px 15px;
+	margin: 5px;
+	background-color: #eae1e1;
+	border-radius: 33px;
+}
+.fzflSlugTitle{
+	padding-right: 5px;
+}
+#fzflOverlay{
+	position: fixed; /* Sit on top of the page content */
+	display: none; /* Hidden by default */
+	width: 100%; /* Full width (cover the whole page) */
+	height: 100%; /* Full height (cover the whole page) */
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: rgba(0,0,0,0.5); /* Black background with opacity */
+	z-index: 10000; /* Specify a stack order in case you're using a different order for other elements */
+	cursor: pointer; /* Add a pointer on hover */
+}
+#fzflOverlayText{
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	font-size: 50px;
+	color: white;
+	transform: translate(-50%,-50%);
+	-ms-transform: translate(-50%,-50%);
+}
+#fzflOverlay .fzflPreview{
+	display: inline-block;
+	margin: 20px;
+    vertical-align: middle;
+}
+.fzflFilterWrapper i, .fzflFilterWrapper svg {
+	display: inline-block;
+	float: right;
+}
+.fzflMainWrapper .fzflCount{
+	font-size: smaller;
+	padding-left: 9px;
+}
+.fzflMainWrapper .fzflBlockClear{
+	display:none;
+	cursor: pointer;
+	font-size: smaller;
+	text-decoration: underline;
+}
+.fzflPriceTooltipShowAsText {
+	padding:0px !important;
+	margin:0px !important;
+	min-width:auto !important;
+	font-size: inherit !important;
+	color: inherit !important;
+	background:transparent !important;
+	border:none !important;
+	box-shadow:none !important;
+	text-align:center !important;
+	outline:0 !important;
+}
+.fzflVisibleBufferMin, .fzflVisibleBufferMax{
+	position: absolute;
+	top: -1000px;
+	left: -1000px;
+	visibility: hidden;
+	white-space: nowrap;
+}
+.rtl .fzflVisibleBufferMin, .rtl .fzflVisibleBufferMax{
+    right: -1000px;
+    left: 0;
+}
+.fzflTitleToggle {
+	position:relative;
+	display:inline-block;
+	margin-right: 0;
+	text-align: center;
+	padding-top: 0px;
+	cursor:pointer;
+}
+.fzflTitleToggle::before {
+	display: inline-block;
+	cursor:pointer;
+}
+.fzflColorsFilterHor .fzflColorsRow div {
+	display:inline-block;
+}
+.ms-options ul {
+	margin-left:0px;
+}
+.fzflFilterWrapper .ui-slider-horizontal {
+	margin-top:20px !important;
+}
+.fzflFilterWrapper input[type=checkbox], .fzflFilterWrapper input[type=radio] {
+    clear: none;
+    cursor: pointer;
+    display: inline-block;
+    line-height: 0;
+}
+.fzflColorsFilter input {
+	display:none !important;
+}
+.fzflFilterWrapper ul li::before {
+  display:none !important;
+}
+.fzflFilterWrapper ul:not(.fzflButtonsFilter) li {
+	width: auto !important;
+}
+.fzflFilterWrapper ul:not(.fzflButtonsFilter) li {
+    padding-left: 0px !important;
+    margin-left: 0px !important;
+}
+.rtl .fzflFilterWrapper ul:not(.fzflButtonsFilter) li {
+  padding-right: 0px !important;
+  padding-left: 10px !important;
+  margin-right: 0px !important;
+}
+.fzflFilterWrapper label, .fzflFilterWrapper select, .fzflPriceFilterRange, .fzflFilterWrapper .ui-slider-handle {
+	cursor:pointer !important;
+}
+.fzflFilterVerScroll {
+	display: block;
+	position: relative;
+	width: 100%;
+	margin: 0px;
+	padding: 0px;
+	padding-inline-start: 0;
+	padding-left: 0px;
+	padding-bottom: 1px;
+}
+.fzflFilterLayoutVer, .fzflFilterLayoutHor {
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-wrap: wrap;
+	flex-wrap: wrap;
+	-ms-flex-align: start;
+	align-items: start;
+}
+.fzflFilterLayoutVer>li, .fzflFilterLayoutHor>li {
+	width: auto;
+	margin-right: 0;
+	margin-left: 0;
+	padding-right: 10px;
+}
+.rtl .fzflFilterLayoutVer>li, .rtl .fzflFilterLayoutHor>li {
+	padding-right: 0;
+	padding-left: 10px;
+}
+
+.fzflFilterWrapper[data-filter-type="fzflPriceRange"] .fzflCheckbox input {
+  position: relative;
+}
+.fzflFilterWrapper .irs-line {
+	overflow: initial;
+}
+.fzflCheckboxHier li>ul {
+    margin-left: 1em;
+	padding-left: 0;
+}
+.fzflCheckboxHier li>ul.fzflHideParent li {
+	width: 100%!important;
+}
+.wfpClickable {
+	cursor: pointer;
+}
+.rtl .fzflFilterWrapper li {
+	text-align: right !important;
+}
+.rtl .fzflTitleToggle {
+	float: left !important;
+}
+.fzflBlockAnimated.fzflHide {
+    max-height: 0;
+    -webkit-transition: max-height 0.4s ease-out;
+	-moz-transition: max-height 0.4s ease-out;
+	transition: max-height 0.4s ease-out;
+}
+.fzflFilterContent {
+    width: 100%;
+    box-sizing: border-box;
+}
+.fzflFilterContent ul input[type="checkbox"] {
+    appearance: auto !important;
+}
+.fzflBlockAnimated {
+	overflow: hidden;
+    max-height: 1000px;
+    -webkit-transition: max-height 0.8s ease-in;
+	-moz-transition: max-height 0.8s ease-in;
+	transition: max-height 0.8s ease-in;
+}
+.fzflFilterWrapper[data-filter-type="fzflPrice"] .fzflFilterContent {
+	overflow: visible;
+	padding-left: 10px;
+	padding-right: 10px;
+}
+.fzflFilterWrapper[data-filter-type="fzflPrice"] .fzflFilterContent.fzflHide {
+	display: none;
+}
+.fzflOptionDisabled {
+	color: #acacac;
+}
+.fzflPriceRangeField::-webkit-outer-spin-button,
+.fzflPriceRangeField::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+.fzflSearchHidden, .fzflSelectCopies {
+	display: none !important;
+}
+.fzflFilterContent .ms-search {
+	display: inline-block;
+	margin: 0;
+	min-height: 26px;
+	padding: 4px;
+	position: relative;
+	white-space: nowrap;
+	width: 100%;
+}
+.fzflFilterWrapper .fzflFilterContent .ms-options-wrap > .ms-options > .ms-search input {
+	border: 1px groove;
+	width: 100%;
+	outline: none;
+	border-radius: 0;
+	height: auto;
+}
+@media only screen and (min-width : 1140px) {
+	.fzflFilterWrapper .fzflPriceInputs {
+		white-space: nowrap;
+	}
+}
+
+.hidePageCategory {
+	display: none !important;
+}
+
+ul ul.fzflHideAllParent {
+	margin: 0;
+}
+.rtl .fzflSingleInputSearch button, .rtl .fzflSearchWrapper button {
+	left: 0 !important;
+	right: auto !important;
+}
+.rtl .fzflSingleInputSearch input, .rtl .fzflSearchWrapper input {
+	padding-left: 25px !important;
+}
+.rtl .fzflMainWrapper .fzflCount {
+	padding-left: 0;
+	padding-right: 10px;
+}
+.rtl .fzflFilterWrapper i, .rtl .fzflFilterWrapper svg {
+    float: left;
+}
+.fzflSrOnly {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}

@@ -1,0 +1,25 @@
+.widget-content .fzflWidgetRow.fzflMapRow {
+	margin: 10px 0;
+}
+.widget-content .fzflWidgetRowCell {
+	float: left;
+	margin-bottom: 10px;
+}
+.widget-content .fzflWidgetRowCell .fzflWidgetSuboptionsCell {
+	margin-top: 10px;
+}
+.widget-content .fzflWidgetRowCell.fzflFirstCell {
+	width: 40%;
+}
+.widget-content .fzflWidgetRowCell.fzflLastCell {
+	width: 60%;
+}
+.widget-content .fzflWidgetRow input[type="text"], .widget-content .fzflWidgetRow select {
+	width: 100%;
+}
+.widget-content .fzflWidgetRow input[type="checkbox"] {
+	vertical-align: bottom;
+}
+.widget-content .fuzwp-info {
+	vertical-align: middle;
+}
